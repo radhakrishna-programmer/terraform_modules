@@ -1,0 +1,17 @@
+# Terraform local files
+.terraform/                # plugin & module cache
+.terraform.lock.hcl        # provider dependency lock file (optional, see below)
+
+# State files (NEVER push)
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Crash log
+crash.log
+
+# Variable values (sensitive data)
+*.tfvars
+*.tfvars.json
+
